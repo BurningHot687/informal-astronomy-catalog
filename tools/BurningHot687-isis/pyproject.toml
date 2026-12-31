@@ -1,0 +1,10 @@
+[project]
+name = "burninghot687-isis"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "kalasiris>=1.11.0",
+    "numpy>=2.6.0",
+    "rasterio>=1.5.2",
+    "scipy>=1.18.1",
+]
